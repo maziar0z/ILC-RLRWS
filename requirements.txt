@@ -1,0 +1,7 @@
+numpy
+scipy
+pandas
+matplotlib
+casadi
+keyboard
+# pycmssdk: Commsignia OBU SDK, installed from the vendor package (not on PyPI)

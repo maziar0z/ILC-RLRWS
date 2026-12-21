@@ -1,0 +1,37 @@
+# Whitelist: only the files needed to run the real-time RLRWS are tracked.
+# Driver logs (data/, run_data/, record_data*/), captures, debug CSVs and offline tools stay local.
+/*
+!/.gitignore
+!/README.md
+!/readme
+!/requirements.txt
+
+# entry blocks (run in this order)
+!/obu_info_block.py
+!/traffic_prediction_block.py
+!/warning_block_IDMAR.py
+!/plotting_block.py
+
+# modules they import
+!/idm_ar.py
+!/UKF.py
+!/cav_data.py
+!/constants.py
+!/coord2dist.py
+!/dist_helper.py
+!/distance_finder.py
+!/est_pred_param.py
+!/estimation_param.py
+!/helper.py
+!/measurement.py
+!/nmpc_rlrws_no_preced.py
+!/prediction.py
+!/time_convert.py
+!/traffic_dynamics.py
+!/warning.py
+
+# runtime data read by obu_info_block.py
+!/map/
+!/traj_ref/
+
+__pycache__/
